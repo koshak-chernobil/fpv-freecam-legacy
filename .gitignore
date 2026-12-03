@@ -1,0 +1,25 @@
+# Gradle & Build
+.gradle/
+build/
+out/
+
+# Minecraft / Fabric Loom
+run/
+.fabric/
+remapClasspath.txt
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*
