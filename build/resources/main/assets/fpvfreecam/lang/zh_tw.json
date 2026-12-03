@@ -1,0 +1,17 @@
+{
+  "config.fpvfreecam.title": "FPV FREECAM (LEGACY)",
+  "config.fpvfreecam.category.general": "一般設定",
+  "config.fpvfreecam.enabled": "啟用 FPV 模式",
+  "config.fpvfreecam.vignette": "FPV 眼鏡暗角",
+  "config.fpvfreecam.sounds": "無人機馬達音效",
+  "config.fpvfreecam.volume": "馬達音量 (%)",
+  "config.fpvfreecam.noise": "距離訊號干擾",
+  "config.fpvfreecam.max_dist": "水平訊號範圍 (方塊)",
+  "config.fpvfreecam.max_height": "垂直高度限制 (方塊)",
+  "config.fpvfreecam.max_roll": "最大相機橫滾角 (度)",
+  "config.fpvfreecam.motion_blur": "Enable Motion Blur",
+  "config.fpvfreecam.motion_blur_strength": "Motion Blur Strength (%)",
+  "config.fpvfreecam.auto_return": "Auto-Exit Freecam Near Player",
+  "config.fpvfreecam.radio_filter": "Voice & Audio Distance Interference",
+  "config.fpvfreecam.infinite_range": "無限訊號範圍 (適配 Voxy)"
+}

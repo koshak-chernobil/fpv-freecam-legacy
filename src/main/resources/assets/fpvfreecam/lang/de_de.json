@@ -1,0 +1,17 @@
+{
+  "config.fpvfreecam.title": "FPV FREECAM (LEGACY)",
+  "config.fpvfreecam.category.general": "Allgemeine Einstellungen",
+  "config.fpvfreecam.enabled": "FPV-Modus aktivieren",
+  "config.fpvfreecam.vignette": "FPV-Brillen-Vignette",
+  "config.fpvfreecam.sounds": "Drohnen-Motorgeräusche",
+  "config.fpvfreecam.volume": "Motorlautstärke (%)",
+  "config.fpvfreecam.noise": "Bildrauschen bei Entfernung",
+  "config.fpvfreecam.max_dist": "Horizontale Reichweite (Blöcke)",
+  "config.fpvfreecam.max_height": "Vertikales Höhenlimit (Blöcke)",
+  "config.fpvfreecam.max_roll": "Max. Kameraneigung (Grad)",
+  "config.fpvfreecam.motion_blur": "Enable Motion Blur",
+  "config.fpvfreecam.motion_blur_strength": "Motion Blur Strength (%)",
+  "config.fpvfreecam.auto_return": "Auto-Exit Freecam Near Player",
+  "config.fpvfreecam.radio_filter": "Voice & Audio Distance Interference",
+  "config.fpvfreecam.infinite_range": "Unendliche Signalreichweite (für Voxy)"
+}

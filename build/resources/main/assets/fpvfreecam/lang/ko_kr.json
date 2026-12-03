@@ -1,0 +1,17 @@
+{
+  "config.fpvfreecam.title": "FPV FREECAM (LEGACY)",
+  "config.fpvfreecam.category.general": "일반 설정",
+  "config.fpvfreecam.enabled": "FPV 모드 활성화",
+  "config.fpvfreecam.vignette": "FPV 고글 비네팅",
+  "config.fpvfreecam.sounds": "드론 모터 소리",
+  "config.fpvfreecam.volume": "모터 음량 (%)",
+  "config.fpvfreecam.noise": "거리에 따른 노이즈 간섭",
+  "config.fpvfreecam.max_dist": "수평 신호 범위 (블록)",
+  "config.fpvfreecam.max_height": "수직 고도 제한 (블록)",
+  "config.fpvfreecam.max_roll": "최대 카메라 롤 각도 (도)",
+  "config.fpvfreecam.motion_blur": "Enable Motion Blur",
+  "config.fpvfreecam.motion_blur_strength": "Motion Blur Strength (%)",
+  "config.fpvfreecam.auto_return": "Auto-Exit Freecam Near Player",
+  "config.fpvfreecam.radio_filter": "Voice & Audio Distance Interference",
+  "config.fpvfreecam.infinite_range": "무제한 신호 범위 (Voxy용)"
+}

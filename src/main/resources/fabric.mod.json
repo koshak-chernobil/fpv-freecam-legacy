@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "fpvfreecam",
+  "version": "${version}",
+  "name": "FPV FREECAM (LEGACY)",
+  "description": "FPV drone camera overlay, vignette, signal lost screen, dive camera roll, and motor sound effects for Legacy Freecam.",
+  "authors": [
+    "_MASHK273_"
+  ],
+  "icon": "assets/fpvfreecam/icon.png",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mashk273.fpvfreecam.FpvFreecamClient"
+    ],
+    "modmenu": [
+      "com.mashk273.fpvfreecam.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "fpvfreecam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "legacyfreecam": "*"
+  }
+}
