@@ -1,0 +1,3 @@
+* linguist-detectable=false
+*.java linguist-detectable=true
+*.fsh linguist-detectable=true

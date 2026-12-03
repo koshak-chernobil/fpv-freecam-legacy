@@ -1,0 +1,17 @@
+{
+  "config.fpvfreecam.title": "FPV FREECAM (LEGACY)",
+  "config.fpvfreecam.category.general": "Основные настройки",
+  "config.fpvfreecam.enabled": "Включить FPV-режим",
+  "config.fpvfreecam.vignette": "Виньетка FPV-очков",
+  "config.fpvfreecam.sounds": "Включить звуки дрона",
+  "config.fpvfreecam.volume": "Громкость моторов (%)",
+  "config.fpvfreecam.noise": "Помехи при удалении",
+  "config.fpvfreecam.max_dist": "Дальность по горизонтали (блоки)",
+  "config.fpvfreecam.max_height": "Лимит подъёма вверх (блоки)",
+  "config.fpvfreecam.max_roll": "Макс. крен камеры (град.)",
+  "config.fpvfreecam.motion_blur": "Включить Motion Blur",
+  "config.fpvfreecam.motion_blur_strength": "Сила Motion Blur (%)",
+  "config.fpvfreecam.auto_return": "Возврат при подлёте к себе",
+  "config.fpvfreecam.radio_filter": "Помехи звука и войс-чата",
+  "config.fpvfreecam.infinite_range": "Бесконечный лимит связи (для Voxy)"
+}

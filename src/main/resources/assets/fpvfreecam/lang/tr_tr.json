@@ -1,0 +1,17 @@
+{
+  "config.fpvfreecam.title": "FPV FREECAM (LEGACY)",
+  "config.fpvfreecam.category.general": "Genel Ayarlar",
+  "config.fpvfreecam.enabled": "FPV Modunu Etkinleştir",
+  "config.fpvfreecam.vignette": "FPV Gözlük Vinyeti",
+  "config.fpvfreecam.sounds": "Drone Motor Sesleri",
+  "config.fpvfreecam.volume": "Motor Ses Seviyesi (%)",
+  "config.fpvfreecam.noise": "Mesafe Paraziti",
+  "config.fpvfreecam.max_dist": "Yatay Sinyal Menzili (blok)",
+  "config.fpvfreecam.max_height": "Dikey Yükseklik Sınırı (blok)",
+  "config.fpvfreecam.max_roll": "Maks. Kamera Yatış Açısı (derece)",
+  "config.fpvfreecam.motion_blur": "Enable Motion Blur",
+  "config.fpvfreecam.motion_blur_strength": "Motion Blur Strength (%)",
+  "config.fpvfreecam.auto_return": "Auto-Exit Freecam Near Player",
+  "config.fpvfreecam.radio_filter": "Voice & Audio Distance Interference",
+  "config.fpvfreecam.infinite_range": "Sınırsız Sinyal Menzili (Voxy için)"
+}

@@ -1,0 +1,11 @@
+{
+  "drone_motor": {
+    "sounds": [{ "name": "fpvfreecam:drone_motor", "stream": false }]
+  },
+  "drone_arm": {
+    "sounds": [{ "name": "fpvfreecam:drone_arm", "stream": false }]
+  },
+  "drone_disarm": {
+    "sounds": [{ "name": "fpvfreecam:drone_disarm", "stream": false }]
+  }
+}
