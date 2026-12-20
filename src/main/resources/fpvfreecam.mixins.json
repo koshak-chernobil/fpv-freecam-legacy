@@ -6,7 +6,11 @@
   "client": [
     "GameRendererMixin",
     "SoundEngineMixin",
-    "GuiMixin"
+    "GuiMixin",
+    "OptionsMixin",
+    "CameraMixin",
+    "LevelRendererMixin",
+    "BlockLightEngineMixin"
   ],
   "injectors": {
     "defaultRequire": 1

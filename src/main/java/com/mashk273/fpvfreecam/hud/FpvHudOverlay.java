@@ -28,6 +28,15 @@ public class FpvHudOverlay {
 
         int w = graphics.guiWidth();
         int h = graphics.guiHeight();
+        int mode = FpvFreecamClient.droneCameraMode;
+        String camModeStr = (mode == 0) ? "CAM: 1ST (FPV)" : (mode == 1 ? "CAM: 3RD PERSON" : "CAM: 2ND PERSON");
+        graphics.text(mc.font, camModeStr, 10, h - 34, mode == 0 ? 0xCCFFFFFF : 0xFF55FFAA, true);
+        if (com.mashk273.fpvfreecam.multiplayer.DroneNetworkSync.flashlightEnabled) {
+            graphics.text(mc.font, "LIGHT: ON", 10, h - 22, 0xFF000000 | (FpvConfig.INSTANCE.flashlightColor & 0xFFFFFF), true);
+        }
+        if (com.mashk273.fpvfreecam.multiplayer.DroneNetworkSync.laserEnabled) {
+            graphics.text(mc.font, "LASER: ON", 76, h - 22, 0xFF000000 | (FpvConfig.INSTANCE.laserColor & 0xFFFFFF), true);
+        }
         long now = System.currentTimeMillis();
 
         double dx = mc.player.getX() - cam.getX();

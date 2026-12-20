@@ -16,6 +16,9 @@
     ],
     "modmenu": [
       "com.mashk273.fpvfreecam.config.ModMenuIntegration"
+    ],
+    "voicechat": [
+      "com.mashk273.fpvfreecam.voice.FpvVoicechatPlugin"
     ]
   },
   "mixins": [

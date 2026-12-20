@@ -10,6 +10,22 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class FpvConfig {
+    public float descentBlocks = 0.5f;
+    public float descentSeconds = 2.0f;
+    public boolean showOtherDrones = true;
+    public int flashlightKeyCode = -1;
+    public int cameraViewKeyCode = -1;
+    public int laserKeyCode = -1;
+    public int flashlightColor = 0xFFF6D8;
+    public int laserColor = 0xFF2244;
+    public String droneVisualStyle = "RACING";
+    public int droneLedColor = 0x00FF88;
+    public int nickColor = 0x00FFAA;
+    public boolean voiceRadioEffect = true;
+    public boolean realisticDronePhysics = true;
+    public float droneInertia = 0.65f;
+    public float droneResponsiveness = 1.0f;
+
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Path CONFIG_PATH = FabricLoader.getInstance().getConfigDir().resolve("fpvfreecam.json");
     public static FpvConfig INSTANCE = new FpvConfig();
