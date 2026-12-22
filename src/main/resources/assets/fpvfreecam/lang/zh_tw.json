@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Customize Drone...",
   "config.fpvfreecam.nick_color_label": "Nickname Color",
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
-  "config.fpvfreecam.category.all": "All Settings (Search)"
+  "config.fpvfreecam.category.all": "All Settings (Search)",
+  "gui.fpvfreecam.tab.body": "機身 / 暱稱",
+  "gui.fpvfreecam.tab.fx": "燈光 / 雷射",
+  "gui.fpvfreecam.light.on": "燈光: 開",
+  "gui.fpvfreecam.light.off": "燈光: 關",
+  "gui.fpvfreecam.laser.on": "雷射: 開",
+  "gui.fpvfreecam.laser.off": "雷射: 關",
+  "gui.fpvfreecam.preview_header.fullscreen": "無人機預覽（全螢幕）",
+  "gui.fpvfreecam.preview_hint": "按住左鍵拖曳 — 360°旋轉 | 滾輪 — 縮放 (%sx)",
+  "gui.fpvfreecam.nick_color_value": "暱稱顏色: %s",
+  "gui.fpvfreecam.flashlight_color": "探照燈顏色",
+  "gui.fpvfreecam.laser_color": "雷射顏色",
+  "gui.fpvfreecam.drone_model": "無人機型號:"
 }

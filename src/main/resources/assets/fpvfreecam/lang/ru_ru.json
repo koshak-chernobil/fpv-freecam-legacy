@@ -39,5 +39,17 @@
   "config.fpvfreecam.rotate_hint": "ЛКМ — вращение 360° | ПКМ — наклон (Roll)",
   "config.fpvfreecam.category.all": "Все настройки (Поиск)",
   "key.fpvfreecam.camera_view": "Вид дрона (1-е / 3-е / 2-е лицо)",
-  "key.fpvfreecam.laser": "Лазер дрона"
+  "key.fpvfreecam.laser": "Лазер дрона",
+  "gui.fpvfreecam.tab.body": "Корпус / Ник",
+  "gui.fpvfreecam.tab.fx": "Свет / Лазер",
+  "gui.fpvfreecam.light.on": "Свет: ВКЛ",
+  "gui.fpvfreecam.light.off": "Свет: ВЫКЛ",
+  "gui.fpvfreecam.laser.on": "Лазер: ВКЛ",
+  "gui.fpvfreecam.laser.off": "Лазер: ВЫКЛ",
+  "gui.fpvfreecam.preview_header.fullscreen": "Предпросмотр дрона (Полный экран)",
+  "gui.fpvfreecam.preview_hint": "Зажмите ЛКМ и тяните — вращение 360° | Колёсико — зум (%sx)",
+  "gui.fpvfreecam.nick_color_value": "Цвет ника: %s",
+  "gui.fpvfreecam.flashlight_color": "Цвет света прожектора",
+  "gui.fpvfreecam.laser_color": "Цвет лазера",
+  "gui.fpvfreecam.drone_model": "Модель дрона:"
 }

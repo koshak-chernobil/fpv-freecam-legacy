@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Customize Drone...",
   "config.fpvfreecam.nick_color_label": "Nickname Color",
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
-  "config.fpvfreecam.category.all": "All Settings (Search)"
+  "config.fpvfreecam.category.all": "All Settings (Search)",
+  "gui.fpvfreecam.tab.body": "Tělo / Nick",
+  "gui.fpvfreecam.tab.fx": "Světlo / Laser",
+  "gui.fpvfreecam.light.on": "Světlo: ZAP",
+  "gui.fpvfreecam.light.off": "Světlo: VYP",
+  "gui.fpvfreecam.laser.on": "Laser: ZAP",
+  "gui.fpvfreecam.laser.off": "Laser: VYP",
+  "gui.fpvfreecam.preview_header.fullscreen": "Náhled dronu (Celá obrazovka)",
+  "gui.fpvfreecam.preview_hint": "Podržte LTM a táhněte — otočení 360° | Kolečko — zoom (%sx)",
+  "gui.fpvfreecam.nick_color_value": "Barva nicku: %s",
+  "gui.fpvfreecam.flashlight_color": "Barva světla",
+  "gui.fpvfreecam.laser_color": "Barva laseru",
+  "gui.fpvfreecam.drone_model": "Model dronu:"
 }

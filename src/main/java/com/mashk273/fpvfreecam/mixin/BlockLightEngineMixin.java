@@ -11,7 +11,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LightEngine.class)
 public class BlockLightEngineMixin {
-    @Inject(method = "getLightValue", at = @At("RETURN"), cancellable = true)
+    @Inject(
+        method = "getLightValue(Lnet/minecraft/core/BlockPos;)I",
+        at = @At("RETURN"),
+        cancellable = true,
+        remap = false
+    )
     private void fpvfreecam$applyDroneFlashlight(BlockPos pos, CallbackInfoReturnable<Integer> cir) {
         if ((Object) this instanceof BlockLightEngine) {
             int dyn = DroneFlashlightManager.getDynamicLight(pos);

@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Customize Drone...",
   "config.fpvfreecam.nick_color_label": "Nickname Color",
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
-  "config.fpvfreecam.category.all": "All Settings (Search)"
+  "config.fpvfreecam.category.all": "All Settings (Search)",
+  "gui.fpvfreecam.tab.body": "Cuerpo / Nick",
+  "gui.fpvfreecam.tab.fx": "Luz / Láser",
+  "gui.fpvfreecam.light.on": "Luz: SÍ",
+  "gui.fpvfreecam.light.off": "Luz: NO",
+  "gui.fpvfreecam.laser.on": "Láser: SÍ",
+  "gui.fpvfreecam.laser.off": "Láser: NO",
+  "gui.fpvfreecam.preview_header.fullscreen": "Vista previa del dron (Pantalla completa)",
+  "gui.fpvfreecam.preview_hint": "Mantén clic izq. y arrastra — girar 360° | Rueda — zoom (%sx)",
+  "gui.fpvfreecam.nick_color_value": "Color del nick: %s",
+  "gui.fpvfreecam.flashlight_color": "Color de la linterna",
+  "gui.fpvfreecam.laser_color": "Color del láser",
+  "gui.fpvfreecam.drone_model": "Modelo de dron:"
 }
