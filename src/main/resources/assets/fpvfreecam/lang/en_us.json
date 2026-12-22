@@ -39,5 +39,17 @@
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
   "config.fpvfreecam.category.all": "All Settings (Search)",
   "key.fpvfreecam.camera_view": "Drone Camera View (1st / 3rd / 2nd)",
-  "key.fpvfreecam.laser": "Drone Laser"
+  "key.fpvfreecam.laser": "Drone Laser",
+  "gui.fpvfreecam.tab.body": "Body / Nick",
+  "gui.fpvfreecam.tab.fx": "Light / Laser",
+  "gui.fpvfreecam.light.on": "Light: ON",
+  "gui.fpvfreecam.light.off": "Light: OFF",
+  "gui.fpvfreecam.laser.on": "Laser: ON",
+  "gui.fpvfreecam.laser.off": "Laser: OFF",
+  "gui.fpvfreecam.preview_header.fullscreen": "Drone Preview (Fullscreen)",
+  "gui.fpvfreecam.preview_hint": "Hold LMB & drag — 360° rotate | Scroll — zoom (%sx)",
+  "gui.fpvfreecam.nick_color_value": "Nick color: %s",
+  "gui.fpvfreecam.flashlight_color": "Flashlight color",
+  "gui.fpvfreecam.laser_color": "Laser color",
+  "gui.fpvfreecam.drone_model": "Drone model:"
 }

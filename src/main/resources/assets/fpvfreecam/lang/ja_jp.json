@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Customize Drone...",
   "config.fpvfreecam.nick_color_label": "Nickname Color",
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
-  "config.fpvfreecam.category.all": "All Settings (Search)"
+  "config.fpvfreecam.category.all": "All Settings (Search)",
+  "gui.fpvfreecam.tab.body": "機体 / 名前",
+  "gui.fpvfreecam.tab.fx": "ライト / レーザー",
+  "gui.fpvfreecam.light.on": "ライト: オン",
+  "gui.fpvfreecam.light.off": "ライト: オフ",
+  "gui.fpvfreecam.laser.on": "レーザー: オン",
+  "gui.fpvfreecam.laser.off": "レーザー: オフ",
+  "gui.fpvfreecam.preview_header.fullscreen": "ドローンプレビュー（全画面）",
+  "gui.fpvfreecam.preview_hint": "左クリック＆ドラッグで360°回転 | ホイールでズーム (%sx)",
+  "gui.fpvfreecam.nick_color_value": "名前の色: %s",
+  "gui.fpvfreecam.flashlight_color": "ライトの色",
+  "gui.fpvfreecam.laser_color": "レーザーの色",
+  "gui.fpvfreecam.drone_model": "ドローンモデル:"
 }

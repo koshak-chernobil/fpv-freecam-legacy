@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Customize Drone...",
   "config.fpvfreecam.nick_color_label": "Nickname Color",
   "config.fpvfreecam.rotate_hint": "LMB — Rotate 360° | RMB — Roll Tilt",
-  "config.fpvfreecam.category.all": "All Settings (Search)"
+  "config.fpvfreecam.category.all": "All Settings (Search)",
+  "gui.fpvfreecam.tab.body": "Gövde / İsim",
+  "gui.fpvfreecam.tab.fx": "Işık / Lazer",
+  "gui.fpvfreecam.light.on": "Işık: AÇIK",
+  "gui.fpvfreecam.light.off": "Işık: KAPALI",
+  "gui.fpvfreecam.laser.on": "Lazer: AÇIK",
+  "gui.fpvfreecam.laser.off": "Lazer: KAPALI",
+  "gui.fpvfreecam.preview_header.fullscreen": "Drone Önizleme (Tam Ekran)",
+  "gui.fpvfreecam.preview_hint": "Sol tık basılı tut ve sürükle — 360° döndür | Tekerlek — yakınlaştır (%sx)",
+  "gui.fpvfreecam.nick_color_value": "İsim rengi: %s",
+  "gui.fpvfreecam.flashlight_color": "El feneri rengi",
+  "gui.fpvfreecam.laser_color": "Lazer rengi",
+  "gui.fpvfreecam.drone_model": "Drone modeli:"
 }

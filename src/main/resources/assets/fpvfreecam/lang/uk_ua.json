@@ -37,5 +37,17 @@
   "config.fpvfreecam.open_customization.open": "Настроить дрона...",
   "config.fpvfreecam.nick_color_label": "Цвет ника",
   "config.fpvfreecam.rotate_hint": "ЛКМ — вращение 360° | ПКМ — наклон (Roll)",
-  "config.fpvfreecam.category.all": "Все настройки (Поиск)"
+  "config.fpvfreecam.category.all": "Все настройки (Поиск)",
+  "gui.fpvfreecam.tab.body": "Корпус / Нік",
+  "gui.fpvfreecam.tab.fx": "Світло / Лазер",
+  "gui.fpvfreecam.light.on": "Світло: УВІМК",
+  "gui.fpvfreecam.light.off": "Світло: ВИМК",
+  "gui.fpvfreecam.laser.on": "Лазер: УВІМК",
+  "gui.fpvfreecam.laser.off": "Лазер: ВИМК",
+  "gui.fpvfreecam.preview_header.fullscreen": "Попередній перегляд дрона (На весь екран)",
+  "gui.fpvfreecam.preview_hint": "Затисніть ЛКМ і тягніть — обертання 360° | Коліщатко — зум (%sx)",
+  "gui.fpvfreecam.nick_color_value": "Колір ніку: %s",
+  "gui.fpvfreecam.flashlight_color": "Колір світла прожектора",
+  "gui.fpvfreecam.laser_color": "Колір лазера",
+  "gui.fpvfreecam.drone_model": "Модель дрона:"
 }
